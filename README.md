@@ -1,0 +1,2 @@
+# 2025iFLYTEKAlzheimer-sDisease-MildCognitiveImpairmentPredictionChallengeSeason2
+2025讯飞阿尔茨海默症-轻度认知障碍疾病预测挑战赛 赛季2
